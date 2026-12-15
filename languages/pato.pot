@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Pato 1.1.2\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/pato-blocks\n"
+"Project-Id-Version: Pato 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/pato\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-14T14:40:03+00:00\n"
+"POT-Creation-Date: 2026-12-15T11:00:47+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: pato\n"
@@ -100,10 +100,12 @@ msgid "Complete page layouts."
 msgstr ""
 
 #: inc/front-page-setup.php:33
+#: inc/starter-screen.php:215
 msgid "Home"
 msgstr ""
 
 #: inc/front-page-setup.php:38
+#: inc/starter-content.php:162
 msgid "Menu"
 msgstr ""
 
@@ -127,7 +129,7 @@ msgstr ""
 msgid "Blog"
 msgstr ""
 
-#: inc/front-page-setup.php:240
+#: inc/front-page-setup.php:243
 msgid "Primary"
 msgstr ""
 
@@ -202,16 +204,704 @@ msgstr ""
 msgid "Switch to light mode"
 msgstr ""
 
+#: inc/starter-content.php:9
+msgid "Neighborhood bistro"
+msgstr ""
+
+#: inc/starter-content.php:10
+msgid "Your table around the corner"
+msgstr ""
+
+#: inc/starter-content.php:11
+msgid "A short seasonal menu, the first glasses of the evening and plenty of time for dessert."
+msgstr ""
+
+#: inc/starter-content.php:12
+msgid "Request a table"
+msgstr ""
+
+#: inc/starter-content.php:13
+msgid "From the morning market"
+msgstr ""
+
+#: inc/starter-content.php:14
+msgid "We write the specials after the produce arrives. Ask the team what came in today or share a few plates at the bar."
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "Garden leaves"
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "$12 · Lemon, mustard and herbs"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Roast chicken"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "$24 · Pan juices and new potatoes"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Baked apple"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "$10 · Brown butter and cream"
+msgstr ""
+
+#: inc/starter-content.php:24
+msgid "A table laid with plates and wine in a warm room"
+msgstr ""
+
+#: inc/starter-content.php:25
+msgid "A green salad with smoked salmon"
+msgstr ""
+
+#: inc/starter-content.php:26
+msgid "Roast chicken with a tomato and leaf salad"
+msgstr ""
+
+#: inc/starter-content.php:27
+msgid "Baked apple served with cream"
+msgstr ""
+
+#: inc/starter-content.php:28
+#: inc/starter-content.php:75
+#: inc/starter-content.php:101
+msgid "Visitors at an outdoor Christmas market"
+msgstr ""
+
+#: inc/starter-content.php:29
+msgid "A chef plating a dish at the pass of an open kitchen"
+msgstr ""
+
+#: inc/starter-content.php:34
+#: inc/starter-sites.php:41
+msgid "Fine dining"
+msgstr ""
+
+#: inc/starter-content.php:35
+msgid "An evening in six courses"
+msgstr ""
+
+#: inc/starter-content.php:36
+msgid "Two seatings each evening. Follow a tasting menu that moves from the coast to the orchard."
+msgstr ""
+
+#: inc/starter-content.php:37
+msgid "Request a seating"
+msgstr ""
+
+#: inc/starter-content.php:38
+msgid "At the pass"
+msgstr ""
+
+#: inc/starter-content.php:39
+msgid "The kitchen finishes each dish in view of the dining room. Tell us about dietary requirements when requesting a table so we can discuss the menu."
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "First bite"
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "Trout roe and cultured cream"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Main course"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Seared beef and garden roots"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Final course"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Strawberry, vanilla and almond"
+msgstr ""
+
+#: inc/starter-content.php:49
+msgid "A wine bottle and glasses on a candlelit table"
+msgstr ""
+
+#: inc/starter-content.php:50
+msgid "Canapes with caviar and cured ham on a dark slate"
+msgstr ""
+
+#: inc/starter-content.php:51
+msgid "A seared steak with charred broccoli on a white plate"
+msgstr ""
+
+#: inc/starter-content.php:52
+msgid "Strawberry and cheese canapes on sticks"
+msgstr ""
+
+#: inc/starter-content.php:53
+msgid "A chef cooking over a flaring pan"
+msgstr ""
+
+#: inc/starter-content.php:54
+msgid "A long table laid with glasses and juice"
+msgstr ""
+
+#: inc/starter-content.php:59
+msgid "All-day café"
+msgstr ""
+
+#: inc/starter-content.php:60
+msgid "Coffee first, brunch whenever"
+msgstr ""
+
+#: inc/starter-content.php:61
+msgid "Start by the window with something sweet or gather friends for a long afternoon over sandwiches."
+msgstr ""
+
+#: inc/starter-content.php:62
+msgid "Save a table"
+msgstr ""
+
+#: inc/starter-content.php:63
+msgid "Before the doors open"
+msgstr ""
+
+#: inc/starter-content.php:64
+msgid "The pastry team starts before sunrise. At lunch the counter fills with fresh bread, sandwich fillings and the salad of the day."
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Market sandwich"
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "$11 · Pickles and house mustard"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Lunch salad"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "$14 · Seasonal greens and cheese"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Berry cheesecake"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "$7 · Vanilla crumb"
+msgstr ""
+
+#: inc/starter-content.php:74
+msgid "Club sandwiches cut into triangles on a wooden board"
+msgstr ""
+
+#: inc/starter-content.php:76
+msgid "A plated salad with a glass of white wine behind it"
+msgstr ""
+
+#: inc/starter-content.php:77
+msgid "A slice of cheesecake with raspberry coulis"
+msgstr ""
+
+#: inc/starter-content.php:78
+#: inc/starter-content.php:153
+#: inc/starter-content.php:154
+msgid "A pastry chef arranging chocolates on a counter"
+msgstr ""
+
+#: inc/starter-content.php:79
+msgid "A wine bottle and glasses on a laid table"
+msgstr ""
+
+#: inc/starter-content.php:84
+#: inc/starter-sites.php:53
+msgid "Pizzeria"
+msgstr ""
+
+#: inc/starter-content.php:85
+msgid "Hot slices, late nights"
+msgstr ""
+
+#: inc/starter-content.php:86
+msgid "Slow-fermented dough and a short list of pies. Order a round for the table and try a slice of each."
+msgstr ""
+
+#: inc/starter-content.php:87
+msgid "Gather your group"
+msgstr ""
+
+#: inc/starter-content.php:88
+msgid "Time in the dough"
+msgstr ""
+
+#: inc/starter-content.php:89
+msgid "Each batch rests overnight before we stretch it by hand. A hot oven gives the edges a little char and keeps the middle tender."
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "House red"
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "$16 · Tomato, basil and mozzarella"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Market pie"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "$19 · Roasted vegetables and olives"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Prosciutto plate"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "$13 · Cured ham and bread"
+msgstr ""
+
+#: inc/starter-content.php:99
+msgid "Slices of topped flatbread, close up"
+msgstr ""
+
+#: inc/starter-content.php:100
+msgid "A hand lifting a slice from a pizza on a floured board"
+msgstr ""
+
+#: inc/starter-content.php:102
+msgid "A plated dish finished with cured ham"
+msgstr ""
+
+#: inc/starter-content.php:103
+msgid "The open kitchen seen from the dining room"
+msgstr ""
+
+#: inc/starter-content.php:104
+msgid "Three people touching whisky glasses together over a laid table"
+msgstr ""
+
+#: inc/starter-content.php:109
+msgid "Cocktail bar"
+msgstr ""
+
+#: inc/starter-content.php:110
+msgid "After dark at the counter"
+msgstr ""
+
+#: inc/starter-content.php:111
+msgid "A changing list of drinks, small plates to share and a seat close to the shaker."
+msgstr ""
+
+#: inc/starter-content.php:112
+msgid "Reserve a spot"
+msgstr ""
+
+#: inc/starter-content.php:113
+msgid "Behind the bar"
+msgstr ""
+
+#: inc/starter-content.php:114
+msgid "Citrus is pressed each afternoon and our syrups change with the season. Ask the bartender for a spirit-free version of the house sour."
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "Garden sour"
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "$14 · Citrus and fresh herbs"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "Cellar pour"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "$11 · Wine by the glass"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Counter bites"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "$9 · A selection of three"
+msgstr ""
+
+#: inc/starter-content.php:124
+msgid "A long bar counter set with wine glasses"
+msgstr ""
+
+#: inc/starter-content.php:125
+msgid "A bartender straining a cocktail into a glass"
+msgstr ""
+
+#: inc/starter-content.php:126
+msgid "Glasses of white wine catching the light"
+msgstr ""
+
+#: inc/starter-content.php:127
+msgid "A row of tasting spoons on a dark board"
+msgstr ""
+
+#: inc/starter-content.php:128
+msgid "Three people touching whisky glasses together"
+msgstr ""
+
+#: inc/starter-content.php:129
+msgid "A bar table with wine glasses and red napkins"
+msgstr ""
+
+#: inc/starter-content.php:134
+msgid "Patisserie"
+msgstr ""
+
+#: inc/starter-content.php:135
+msgid "Fresh from the pastry bench"
+msgstr ""
+
+#: inc/starter-content.php:136
+msgid "Small batches of fruit tarts, celebration cakes and delicate treats, with afternoon tea in the window."
+msgstr ""
+
+#: inc/starter-content.php:137
+msgid "Book afternoon tea"
+msgstr ""
+
+#: inc/starter-content.php:138
+msgid "The pastry bench"
+msgstr ""
+
+#: inc/starter-content.php:139
+msgid "The first trays cool just before opening. Come early for fruit tartlets and ask at the counter about the next cake tasting."
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "Fruit tartlets"
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "$6 · Market fruit and custard"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "Tea selection"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "$22 · Four pastries and a pot of tea"
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "Celebration cake"
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "From $48 · Ask about flavors"
+msgstr ""
+
+#: inc/starter-content.php:149
+msgid "Tiered stands of bread, pastries and croissants"
+msgstr ""
+
+#: inc/starter-content.php:150
+msgid "A hand setting a cherry onto cream-filled tartlets"
+msgstr ""
+
+#: inc/starter-content.php:151
+msgid "Layered petit fours topped with strawberries"
+msgstr ""
+
+#: inc/starter-content.php:152
+msgid "Iced cupcakes on a cake stand"
+msgstr ""
+
+#: inc/starter-content.php:163
+msgid "Our kitchen"
+msgstr ""
+
+#: inc/starter-content.php:164
+msgid "Reservations"
+msgstr ""
+
+#: inc/starter-content.php:165
+msgid "Menu item"
+msgstr ""
+
+#: inc/starter-content.php:166
+msgid "Choose a date, time and party size. Please wait for a reply from the team before making your plans."
+msgstr ""
+
+#: inc/starter-core.php:25
+#: inc/starter-core.php:26
+#: inc/starter-screen.php:22
+#: inc/starter-screen.php:116
+msgid "Starter Sites"
+msgstr ""
+
+#: inc/starter-core.php:233
+msgctxt "Title of the posts page created on activation"
+msgid "Blog"
+msgstr ""
+
+#: inc/starter-core.php:261
+#: inc/starter-core.php:272
+#: inc/starter-core.php:301
+msgid "The starter styles could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:441
+msgid "A template part could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:473
+msgid "A required starter section is missing or contains a circular reference."
+msgstr ""
+
+#: inc/starter-core.php:477
+msgid "A required starter section is empty."
+msgstr ""
+
+#: inc/starter-core.php:499
+msgid "A required starter plugin is not active."
+msgstr ""
+
+#: inc/starter-core.php:503
+msgid "The starter page template is unavailable."
+msgstr ""
+
+#: inc/starter-core.php:510
+msgid "A starter page has no sections."
+msgstr ""
+
+#: inc/starter-core.php:520
+msgid "A starter page could not be prepared."
+msgstr ""
+
+#: inc/starter-core.php:531
+msgid "The starter style could not be loaded."
+msgstr ""
+
+#: inc/starter-core.php:551
+#: inc/starter-core.php:582
+msgid "This setup was undone. Choose a starter again to create a new site."
+msgstr ""
+
+#: inc/starter-core.php:586
+msgid "That starter site does not exist."
+msgstr ""
+
+#: inc/starter-core.php:638
+msgid "Setup stopped before it finished. Please try again."
+msgstr ""
+
+#: inc/starter-core.php:653
+#: inc/starter-core.php:831
+#: inc/starter-core.php:839
+msgid "Some setup changes could not be restored."
+msgstr ""
+
+#: inc/starter-core.php:677
+msgid "Another starter is being built. Wait for it to finish before trying again."
+msgstr ""
+
+#: inc/starter-core.php:723
+msgid "The setup recovery copy could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:780
+msgid "There is no starter setup to undo."
+msgstr ""
+
+#: inc/starter-core.php:785
+#: inc/starter-core.php:800
+msgid "Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes."
+msgstr ""
+
+#: inc/starter-core.php:821
+msgid "This setup is no longer the latest one. Refresh the starter screen."
+msgstr ""
+
+#: inc/starter-screen.php:34
+msgid "Explore starter sites and preview your design"
+msgstr ""
+
+#: inc/starter-screen.php:40
+msgid "You cannot change this site’s design."
+msgstr ""
+
+#: inc/starter-screen.php:60
+msgid "Choose a permitted logo."
+msgstr ""
+
+#: inc/starter-screen.php:68
+msgid "Confirm the design change before applying."
+msgstr ""
+
+#: inc/starter-screen.php:72
+msgid "Reload the starter and try again."
+msgstr ""
+
+#: inc/starter-screen.php:76
+msgid "Choose a starter to continue."
+msgstr ""
+
+#: inc/starter-screen.php:118
+msgid "Your previous design and homepage have been restored."
+msgstr ""
+
+#: inc/starter-screen.php:128
+msgid "Finish your website"
+msgstr ""
+
+#: inc/starter-screen.php:129
+msgid "Edit your copy and replace photos in each page. Review the navigation and test the main action before sharing."
+msgstr ""
+
+#: inc/starter-screen.php:135
+msgid "Edit design"
+msgstr ""
+
+#: inc/starter-screen.php:136
+msgid "View website"
+msgstr ""
+
+#: inc/starter-screen.php:147
+msgid "Undo restores your previous design and homepage. New pages and samples move to Trash or drafts."
+msgstr ""
+
+#: inc/starter-screen.php:148
+msgid "Undo last setup"
+msgstr ""
+
+#: inc/starter-screen.php:156
+msgid "Choose a starting point. Customize the text, photos and design in WordPress."
+msgstr ""
+
+#: inc/starter-screen.php:163
+msgid "Personalize and preview"
+msgstr ""
+
+#: inc/starter-screen.php:177
+msgid "All starter sites"
+msgstr ""
+
+#: inc/starter-screen.php:185
+msgid "Layout"
+msgstr ""
+
+#: inc/starter-screen.php:187
+msgid "Full website"
+msgstr ""
+
+#: inc/starter-screen.php:188
+msgid "One page"
+msgstr ""
+
+#: inc/starter-screen.php:191
+msgid "Site title"
+msgstr ""
+
+#: inc/starter-screen.php:193
+msgid "Choose logo"
+msgstr ""
+
+#: inc/starter-screen.php:194
+msgid "Headline"
+msgstr ""
+
+#: inc/starter-screen.php:195
+msgid "Introduction"
+msgstr ""
+
+#: inc/starter-screen.php:199
+msgid "Details"
+msgstr ""
+
+#: inc/starter-screen.php:202
+msgid "Design and main action"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Palette"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Typography"
+msgstr ""
+
+#: inc/starter-screen.php:210
+msgid "Button label"
+msgstr ""
+
+#: inc/starter-screen.php:211
+msgid "External action URL (optional)"
+msgstr ""
+
+#: inc/starter-screen.php:214
+msgid "Preview page"
+msgstr ""
+
+#: inc/starter-screen.php:220
+msgid "Refresh preview"
+msgstr ""
+
+#: inc/starter-screen.php:221
+msgid "Publish new pages and apply the site title, logo, front page, navigation, header, footer and global styles. Existing pages stay available. Only the latest setup can be undone."
+msgstr ""
+
+#: inc/starter-screen.php:222
+msgid "Apply starter"
+msgstr ""
+
+#: inc/starter-screen.php:224
+msgid "Starter preview"
+msgstr ""
+
+#: inc/starter-setup.php:19
+msgid "Preview only. Links and forms are disabled. Nothing has been saved."
+msgstr ""
+
+#: inc/starter-setup.php:53
+msgid "This starter has no supporting sections."
+msgstr ""
+
+#: inc/starter-setup.php:61
+msgid "Enter a complete web address or leave the action URL empty."
+msgstr ""
+
+#: inc/starter-setup.php:106
+msgid "Choose an image you can edit in the Media Library."
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Header"
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Footer"
+msgstr ""
+
+#: inc/starter-setup.php:195
+msgid "Could not save your starter settings."
+msgstr ""
+
 #: inc/starter-sites.php:35
 msgid "Bistro"
 msgstr ""
 
 #: inc/starter-sites.php:36
 msgid "A neighbourhood restaurant: menu, reviews and a booking form."
-msgstr ""
-
-#: inc/starter-sites.php:41
-msgid "Fine dining"
 msgstr ""
 
 #: inc/starter-sites.php:42
@@ -224,10 +914,6 @@ msgstr ""
 
 #: inc/starter-sites.php:48
 msgid "All-day coffee and cake, with gift cards and opening times."
-msgstr ""
-
-#: inc/starter-sites.php:53
-msgid "Pizzeria"
 msgstr ""
 
 #: inc/starter-sites.php:54
@@ -256,32 +942,6 @@ msgstr ""
 
 #: inc/starter-sites.php:89
 msgid "That starter’s pattern is not registered."
-msgstr ""
-
-#: inc/starter-sites.php:196
-#: inc/starter-sites.php:197
-#: inc/starter-sites.php:234
-msgid "Starter sites"
-msgstr ""
-
-#: inc/starter-sites.php:210
-msgid "You cannot do that."
-msgstr ""
-
-#: inc/starter-sites.php:226
-msgid "Imported, and set as the front page."
-msgstr ""
-
-#: inc/starter-sites.php:228
-msgid "View it"
-msgstr ""
-
-#: inc/starter-sites.php:236
-msgid "Each of these builds a front page you can then edit like any other page. Importing never changes or deletes a page you already have, so you can try more than one."
-msgstr ""
-
-#: inc/starter-sites.php:251
-msgid "Import this"
 msgstr ""
 
 #. translators: 1: the update host, 2: the list of values sent, 3: filter name.
@@ -425,6 +1085,66 @@ msgctxt "Pattern title"
 msgid "Footer"
 msgstr ""
 
+#: patterns/gallery-bakery.php
+msgctxt "Pattern title"
+msgid "Gallery: Bakery"
+msgstr ""
+
+#: patterns/gallery-bakery.php
+msgctxt "Pattern description"
+msgid "The bakery starter's gallery."
+msgstr ""
+
+#: patterns/gallery-bar.php
+msgctxt "Pattern title"
+msgid "Gallery: Bar"
+msgstr ""
+
+#: patterns/gallery-bar.php
+msgctxt "Pattern description"
+msgid "The bar starter's gallery."
+msgstr ""
+
+#: patterns/gallery-bistro.php
+msgctxt "Pattern title"
+msgid "Gallery: Bistro"
+msgstr ""
+
+#: patterns/gallery-bistro.php
+msgctxt "Pattern description"
+msgid "The bistro starter's gallery."
+msgstr ""
+
+#: patterns/gallery-cafe.php
+msgctxt "Pattern title"
+msgid "Gallery: Café"
+msgstr ""
+
+#: patterns/gallery-cafe.php
+msgctxt "Pattern description"
+msgid "The café starter's gallery."
+msgstr ""
+
+#: patterns/gallery-fine-dining.php
+msgctxt "Pattern title"
+msgid "Gallery: Fine dining"
+msgstr ""
+
+#: patterns/gallery-fine-dining.php
+msgctxt "Pattern description"
+msgid "The fine dining starter's gallery."
+msgstr ""
+
+#: patterns/gallery-pizzeria.php
+msgctxt "Pattern title"
+msgid "Gallery: Pizzeria"
+msgstr ""
+
+#: patterns/gallery-pizzeria.php
+msgctxt "Pattern description"
+msgid "The pizzeria starter's gallery."
+msgstr ""
+
 #: patterns/gallery.php
 msgctxt "Pattern title"
 msgid "Gallery grid"
@@ -517,7 +1237,7 @@ msgstr ""
 
 #: patterns/hero.php
 msgctxt "Pattern description"
-msgid "Full-width photograph with a headline and two buttons."
+msgid "A full-screen photograph with a large headline and two buttons."
 msgstr ""
 
 #: patterns/hidden-404.php
@@ -605,6 +1325,46 @@ msgctxt "Pattern description"
 msgid "A keyless OpenStreetMap embed. No API key and no consent banner."
 msgstr ""
 
+#: patterns/menu-bakery.php
+msgctxt "Pattern title"
+msgid "Menu: Bakery"
+msgstr ""
+
+#: patterns/menu-bakery.php
+msgctxt "Pattern description"
+msgid "The bakery starter's menu."
+msgstr ""
+
+#: patterns/menu-bar.php
+msgctxt "Pattern title"
+msgid "Menu: Bar"
+msgstr ""
+
+#: patterns/menu-bar.php
+msgctxt "Pattern description"
+msgid "The bar starter's menu."
+msgstr ""
+
+#: patterns/menu-bistro.php
+msgctxt "Pattern title"
+msgid "Menu: Bistro"
+msgstr ""
+
+#: patterns/menu-bistro.php
+msgctxt "Pattern description"
+msgid "The bistro starter's menu."
+msgstr ""
+
+#: patterns/menu-cafe.php
+msgctxt "Pattern title"
+msgid "Menu: Café"
+msgstr ""
+
+#: patterns/menu-cafe.php
+msgctxt "Pattern description"
+msgid "The café starter's menu."
+msgstr ""
+
 #: patterns/menu-course.php
 msgctxt "Pattern title"
 msgid "Menu: one course"
@@ -625,6 +1385,16 @@ msgctxt "Pattern description"
 msgid "A drinks list beside a photograph."
 msgstr ""
 
+#: patterns/menu-fine-dining.php
+msgctxt "Pattern title"
+msgid "Menu: Fine dining"
+msgstr ""
+
+#: patterns/menu-fine-dining.php
+msgctxt "Pattern description"
+msgid "The fine dining starter's menu."
+msgstr ""
+
 #: patterns/menu-lunch-dinner.php
 msgctxt "Pattern title"
 msgid "Menu: lunch and dinner"
@@ -633,6 +1403,16 @@ msgstr ""
 #: patterns/menu-lunch-dinner.php
 msgctxt "Pattern description"
 msgid "Two menu columns with dish names, dotted leaders and prices."
+msgstr ""
+
+#: patterns/menu-pizzeria.php
+msgctxt "Pattern title"
+msgid "Menu: Pizzeria"
+msgstr ""
+
+#: patterns/menu-pizzeria.php
+msgctxt "Pattern description"
+msgid "The pizzeria starter's menu."
 msgstr ""
 
 #: patterns/newsletter.php
@@ -768,6 +1548,66 @@ msgstr ""
 #: patterns/sidebar.php
 msgctxt "Pattern title"
 msgid "Sidebar"
+msgstr ""
+
+#: patterns/specials-bakery.php
+msgctxt "Pattern title"
+msgid "Specials: Bakery"
+msgstr ""
+
+#: patterns/specials-bakery.php
+msgctxt "Pattern description"
+msgid "The bakery starter's weekly offers."
+msgstr ""
+
+#: patterns/specials-bar.php
+msgctxt "Pattern title"
+msgid "Specials: Bar"
+msgstr ""
+
+#: patterns/specials-bar.php
+msgctxt "Pattern description"
+msgid "The bar starter's weekly offers."
+msgstr ""
+
+#: patterns/specials-bistro.php
+msgctxt "Pattern title"
+msgid "Specials: Bistro"
+msgstr ""
+
+#: patterns/specials-bistro.php
+msgctxt "Pattern description"
+msgid "The bistro starter's weekly offers."
+msgstr ""
+
+#: patterns/specials-cafe.php
+msgctxt "Pattern title"
+msgid "Specials: Café"
+msgstr ""
+
+#: patterns/specials-cafe.php
+msgctxt "Pattern description"
+msgid "The café starter's weekly offers."
+msgstr ""
+
+#: patterns/specials-fine-dining.php
+msgctxt "Pattern title"
+msgid "Specials: Fine dining"
+msgstr ""
+
+#: patterns/specials-fine-dining.php
+msgctxt "Pattern description"
+msgid "The fine dining starter's weekly offers."
+msgstr ""
+
+#: patterns/specials-pizzeria.php
+msgctxt "Pattern title"
+msgid "Specials: Pizzeria"
+msgstr ""
+
+#: patterns/specials-pizzeria.php
+msgctxt "Pattern description"
+msgid "The pizzeria starter's weekly offers."
 msgstr ""
 
 #: patterns/specials.php

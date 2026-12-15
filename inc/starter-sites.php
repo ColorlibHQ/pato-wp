@@ -189,76 +189,16 @@ function pato_apply_style_variation( $slug ) {
 	return true;
 }
 
-/**
- * The Appearance → Starter sites screen.
- */
-function pato_starter_menu() {
-	add_theme_page(
-		__( 'Starter sites', 'pato' ),
-		__( 'Starter sites', 'pato' ),
-		'edit_theme_options',
-		'pato-starters',
-		'pato_render_starter_page'
-	);
+// Preserve old bookmarks without offering two competing setup screens.
+function pato_starter_bookmark() {
+	if ( isset( $_GET['page'] ) && 'pato-starters' === $_GET['page'] && current_user_can( 'edit_theme_options' ) ) {
+		wp_safe_redirect( pato_starter_screen_url() );
+		exit;
+	}
 }
-add_action( 'admin_menu', 'pato_starter_menu' );
+add_action( 'admin_init', 'pato_starter_bookmark' );
 
-/**
- * Render the screen, and handle an import.
- */
+/** Compatibility entry point for integrations linking to the old screen. */
 function pato_render_starter_page() {
-	if ( ! current_user_can( 'edit_theme_options' ) ) {
-		wp_die( esc_html__( 'You cannot do that.', 'pato' ) );
-	}
-
-	$notice = '';
-
-	if ( isset( $_POST['pato_starter'] ) ) {
-		check_admin_referer( 'pato_import_starter' );
-
-		$slug   = sanitize_key( wp_unslash( $_POST['pato_starter'] ) );
-		$result = pato_import_starter( $slug );
-
-		if ( is_wp_error( $result ) ) {
-			$notice = '<div class="notice notice-error"><p>' . esc_html( $result->get_error_message() ) . '</p></div>';
-		} else {
-			$notice = sprintf(
-				'<div class="notice notice-success"><p>%s <a href="%s">%s</a></p></div>',
-				esc_html__( 'Imported, and set as the front page.', 'pato' ),
-				esc_url( get_permalink( $result ) ),
-				esc_html__( 'View it', 'pato' )
-			);
-		}
-	}
-
-	echo '<div class="wrap">';
-	echo '<h1>' . esc_html__( 'Starter sites', 'pato' ) . '</h1>';
-	echo '<p class="description" style="max-width:70ch">'
-		. esc_html__( 'Each of these builds a front page you can then edit like any other page. Importing never changes or deletes a page you already have, so you can try more than one.', 'pato' )
-		. '</p>';
-
-	echo wp_kses_post( $notice );
-
-	echo '<div class="pato-starters">';
-
-	foreach ( pato_starter_sites() as $slug => $starter ) {
-		echo '<div class="pato-starter card">';
-		echo '<h2>' . esc_html( $starter['name'] ) . '</h2>';
-		echo '<p>' . esc_html( $starter['description'] ) . '</p>';
-		echo '<form method="post">';
-		wp_nonce_field( 'pato_import_starter' );
-		echo '<input type="hidden" name="pato_starter" value="' . esc_attr( $slug ) . '">';
-		echo '<button type="submit" class="button button-primary">'
-			. esc_html__( 'Import this', 'pato' ) . '</button>';
-		echo '</form>';
-		echo '</div>';
-	}
-
-	echo '</div>';
-	echo '<style>
-		.pato-starters { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; margin-top: 22px; max-width: 1100px; }
-		.pato-starter.card { margin: 0; padding: 18px 20px; max-width: none; }
-		.pato-starter h2 { margin-top: 0; }
-	</style>';
-	echo '</div>';
+	pato_render_starter_screen();
 }
